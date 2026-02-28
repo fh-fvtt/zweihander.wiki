@@ -18,6 +18,8 @@ For example, if your Ancestry name is "Ogre," and you have a Rollable Table in y
 
 Once you are finished with the Ancestry, click on the "Tiers" tab on the Player Character sheet. In order to add a new Profession to the Player Character sheet, you can either left-click the '+Add' icon on the "Professions" header, adding a new custom Profession, or you can right-click the same icon to open the Professions Compendium, allowing you to drag-and-drop your desired Profession on the Player Character sheet.
 
+## Advancement
+
 <img width="799" height="743" alt="image" src="https://github.com/user-attachments/assets/76259132-b705-48ab-86f5-56961ccfafc5" />
 
 You can left-click a Profession entry to expand it, which will allow you to see all available advances. Advancement is easy: simply left-click any red Skill Rank, Bonus Advance, or Talent in order to purchase it; Reward Points will be deducted automatically based on your current Tier. If you made a mistake, simply left-click the same advancement again. You can right-click Talents in order to open their respective sheets, allowing you to easily preview them.
