@@ -61,7 +61,7 @@ We're done! When performing a Skill Test we do not possess Skill Ranks in, we wi
 
 <img width="648" height="298" alt="image" src="https://github.com/user-attachments/assets/57641c05-9de4-4224-bdad-15e40ecd1a38" />
 
-Simply select the relevant modifier to apply it, and press Roll.
+The tooltip is generated from the Active Effect's description. Simply select the relevant modifier to apply it, and press Roll.
 
 The following table covers currently supported syntax:
 
